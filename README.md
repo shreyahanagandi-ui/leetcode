@@ -5,4 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/shreyahanagandi-ui/leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shreyahanagandi-ui/leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shreyahanagandi-ui/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
